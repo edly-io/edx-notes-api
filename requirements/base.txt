@@ -124,7 +124,7 @@ pydantic==2.12.3
     # via camel-converter
 pydantic-core==2.41.4
     # via pydantic
-pyjwt[crypto]==2.10.1
+pyjwt[crypto]==2.14.0
     # via
     #   -r requirements/base.in
     #   drf-jwt
