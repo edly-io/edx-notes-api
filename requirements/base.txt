@@ -60,7 +60,7 @@ django-waffle==5.0.0
     # via
     #   edx-django-utils
     #   edx-drf-extensions
-djangorestframework==3.16.1
+djangorestframework==3.18.2
     # via
     #   -r requirements/base.in
     #   django-elasticsearch-dsl-drf
