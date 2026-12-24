@@ -35,7 +35,7 @@ camel-converter[pydantic]==5.0.0
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   meilisearch
-certifi==2025.10.5
+certifi==2026.10.19
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -97,7 +97,7 @@ distlib==0.4.0
     # via
     #   -r requirements/test.txt
     #   virtualenv
-django==5.2.7
+django==5.2.20
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/base.txt
@@ -141,7 +141,7 @@ django-waffle==5.0.0
     #   -r requirements/test.txt
     #   edx-django-utils
     #   edx-drf-extensions
-djangorestframework==3.16.1
+djangorestframework==3.18.2
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
@@ -322,7 +322,7 @@ pygments==2.19.2
     #   -r requirements/test.txt
     #   diff-cover
     #   pytest
-pyjwt[crypto]==2.10.1
+pyjwt[crypto]==2.14.0
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt

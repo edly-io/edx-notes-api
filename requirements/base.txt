@@ -16,7 +16,7 @@ attrs==25.4.0
     #   referencing
 camel-converter[pydantic]==5.0.0
     # via meilisearch
-certifi==2025.10.5
+certifi==2026.10.19
     # via
     #   elasticsearch
     #   requests
@@ -30,7 +30,7 @@ click==8.3.0
     # via edx-django-utils
 cryptography==46.0.3
     # via pyjwt
-django==5.2.7
+django==5.2.20
     # via
     #   -c requirements/constraints.txt
     #   -r requirements/base.in
@@ -60,7 +60,7 @@ django-waffle==5.0.0
     # via
     #   edx-django-utils
     #   edx-drf-extensions
-djangorestframework==3.16.1
+djangorestframework==3.18.2
     # via
     #   -r requirements/base.in
     #   django-elasticsearch-dsl-drf
@@ -124,7 +124,7 @@ pydantic==2.12.3
     # via camel-converter
 pydantic-core==2.41.4
     # via pydantic
-pyjwt[crypto]==2.10.1
+pyjwt[crypto]==2.14.0
     # via
     #   -r requirements/base.in
     #   drf-jwt
@@ -172,7 +172,6 @@ stevedore==5.5.0
 typing-extensions==4.15.0
     # via
     #   edx-opaque-keys
-    #   elasticsearch-dsl
     #   pydantic
     #   pydantic-core
     #   referencing
