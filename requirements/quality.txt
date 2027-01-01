@@ -172,7 +172,7 @@ edx-django-utils==8.0.1
     #   -r requirements/base.txt
     #   -r requirements/test.txt
     #   edx-drf-extensions
-edx-drf-extensions==10.6.0
+edx-drf-extensions==10.6.1
     # via
     #   -r requirements/base.txt
     #   -r requirements/test.txt
